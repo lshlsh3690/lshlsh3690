@@ -24,12 +24,6 @@
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 **IoT / Embedded**
 
@@ -41,7 +35,7 @@
 ### 📌 Pinned Project
 
 **[Disaster Alert Archive](https://github.com/LshLsh3690/disaster-alert-archive)** · [🔗 바로가기](https://disaster-alert-archive.co.kr/)
-재난 알림 메시지 아카이빙 및 시각화 프로젝트 (Spring Boot · JPA · PostgreSQL · Redis)
+재난 알림 메시지 아카이빙 및 시각화 프로젝트 (Spring Boot · JPA · PostgreSQL)
 
 ---
 
