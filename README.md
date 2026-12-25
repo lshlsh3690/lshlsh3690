@@ -14,6 +14,12 @@
   SSAFY 15기 Java 트랙 · 재난 알림 메시지 시각화 프로젝트(Disaster Alert Archive) 개발 중
 </p>
 
+<p align="center">
+  <a href="https://lshlsh3690.github.io/">
+    <img src="https://img.shields.io/badge/Tech%20Blog-222222?style=flat-square&logo=githubpages&logoColor=white" alt="기술 블로그"/>
+  </a>
+</p>
+
 ---
 
 ### 🛠 Tech Stack
